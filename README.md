@@ -16,12 +16,12 @@ These six change every few hours. Pick one and it will be waiting for you on my 
 
 <!-- safari:start -->
 <p align="center">
-<a href="https://fakubwoy.github.io/portfolio/?wild=442"><img src="assets/cards/442.svg" width="15%" alt="Catch Spiritomb" title="Catch Spiritomb"></a>
-<a href="https://fakubwoy.github.io/portfolio/?wild=215"><img src="assets/cards/215.svg" width="15%" alt="Catch Sneasel" title="Catch Sneasel"></a>
-<a href="https://fakubwoy.github.io/portfolio/?wild=206"><img src="assets/cards/206.svg" width="15%" alt="Catch Dunsparce" title="Catch Dunsparce"></a>
-<a href="https://fakubwoy.github.io/portfolio/?wild=281"><img src="assets/cards/281.svg" width="15%" alt="Catch Kirlia" title="Catch Kirlia"></a>
-<a href="https://fakubwoy.github.io/portfolio/?wild=1"><img src="assets/cards/1.svg" width="15%" alt="Catch Bulbasaur" title="Catch Bulbasaur"></a>
-<a href="https://fakubwoy.github.io/portfolio/?wild=556"><img src="assets/cards/556.svg" width="15%" alt="Catch Maractus" title="Catch Maractus"></a>
+<a href="https://fakubwoy.github.io/portfolio/?wild=644"><img src="assets/cards/644.svg" width="15%" alt="Catch Zekrom" title="Catch Zekrom"></a>
+<a href="https://fakubwoy.github.io/portfolio/?wild=386"><img src="assets/cards/386.svg" width="15%" alt="Catch Deoxys Normal" title="Catch Deoxys Normal"></a>
+<a href="https://fakubwoy.github.io/portfolio/?wild=68"><img src="assets/cards/68.svg" width="15%" alt="Catch Machamp" title="Catch Machamp"></a>
+<a href="https://fakubwoy.github.io/portfolio/?wild=394"><img src="assets/cards/394.svg" width="15%" alt="Catch Prinplup" title="Catch Prinplup"></a>
+<a href="https://fakubwoy.github.io/portfolio/?wild=199"><img src="assets/cards/199.svg" width="15%" alt="Catch Slowking" title="Catch Slowking"></a>
+<a href="https://fakubwoy.github.io/portfolio/?wild=562"><img src="assets/cards/562.svg" width="15%" alt="Catch Yamask" title="Catch Yamask"></a>
 </p>
 <!-- safari:end -->
 
